@@ -4,8 +4,8 @@
 -- MAIN CONFIG  (EDIT THESE)
 -------------------------------------------------
 
-local WEBHOOK = "https://discordapp.com/api/webhooks/1479886996229853426/Cv0XQfvZH_qB4peG7puBsGM7sRz_KuCSN3irj0Hy6SFa5bVttrsa5NFO46XNI3qN-1CM"
-local PINGID = ""
+local WEBHOOK = getgenv().Webhook or ""
+local PINGID = getgenv().PingID or ""
 -- Only edit the below to true or false
 local CLAIMFREETOKENS = true
 local AUTO_HATCH_ENABLE = true
